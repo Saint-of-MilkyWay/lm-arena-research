@@ -1,0 +1,20 @@
+{
+  "captured_at": "2026-03-12T17:07:01.039504+00:00",
+  "auth_token": "",
+  "auth_source": "none",
+  "cf_clearance": "FRMfm_2NcTLh2bmFiLun_RFVbAM4sDPEPUiLxr7X3tM-1773334920-1.2.1.1-tmNZgbe6Mp7LvIQarubuyOHeIujKGtxetO1kepiBDsIJhjy9Tjm_8CstATSwF0rO6WxNDzqtfNlhOcfrvGZ4htkFVyxu4Epzt.eeGIXmwf0Q1cEbgcaccevno.YyRutsK9GZCcbgNwALkb1odyWLdIIzB94ZjhDQHOIoEPmZpcps81d3lYDfAQGIUAN9dBq6TmzDqE4E0X6W1PO2pK1.KnLq3pwFqLAF9X3KSe9TyTU",
+  "cf_bm": "XaqGYNIZxhWY9W1kbYMKYbcoeHwORifWTm_tpzx5Am0-1773335219-1.0.1.1-KwTCI.rR8KVT7IdVVly9EkP5Bd8ge.tmiEzUnOP9MfyEzrinbJ_7Hb6SEup06H2hkE21w0_xZIkf_C54BkxmcSvsgXYe4u2lTf7tnIg1h6E",
+  "cfuvid": "",
+  "provisional_user_id": "019ce2ff-7142-78e2-825b-8fc4a5fa2374",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+  "all_cookies": {
+    "_ga": "GA1.1.1474611019.1773326438",
+    "provisional_user_id": "019ce2ff-7142-78e2-825b-8fc4a5fa2374",
+    "user_country_code": "US",
+    "_ga_L5C4D55WJJ": "GS2.1.s1773334920$o2$g0$t1773334920$j60$l0$h0",
+    "_ga_DB32ZN1WHB": "GS2.1.s1773334920$o2$g0$t1773334920$j60$l0$h0",
+    "cf_clearance": "FRMfm_2NcTLh2bmFiLun_RFVbAM4sDPEPUiLxr7X3tM-1773334920-1.2.1.1-tmNZgbe6Mp7LvIQarubuyOHeIujKGtxetO1kepiBDsIJhjy9Tjm_8CstATSwF0rO6WxNDzqtfNlhOcfrvGZ4htkFVyxu4Epzt.eeGIXmwf0Q1cEbgcaccevno.YyRutsK9GZCcbgNwALkb1odyWLdIIzB94ZjhDQHOIoEPmZpcps81d3lYDfAQGIUAN9dBq6TmzDqE4E0X6W1PO2pK1.KnLq3pwFqLAF9X3KSe9TyTU",
+    "ph_phc_LG7IJbVJqBsk584rbcKca0D5lV2vHguiijDrVji7yDM_posthog": "%7B%22%24device_id%22%3A%22019ce2ff-7142-78e2-825b-8fc4a5fa2374%22%2C%22distinct_id%22%3A%22019ce2ff-7142-78e2-825b-8fc4a5fa2374%22%2C%22%24sesid%22%3A%5B1773334923619%2C%22019ce2ff-75c3-7add-9bca-d4cc91875951%22%2C1773334918582%5D%2C%22%24initial_person_info%22%3A%7B%22r%22%3A%22%24direct%22%2C%22u%22%3A%22https%3A%2F%2Farena.ai%2Ftext%2Fdirect%22%7D%2C%22%24user_state%22%3A%22anonymous%22%7D",
+    "__cf_bm": "XaqGYNIZxhWY9W1kbYMKYbcoeHwORifWTm_tpzx5Am0-1773335219-1.0.1.1-KwTCI.rR8KVT7IdVVly9EkP5Bd8ge.tmiEzUnOP9MfyEzrinbJ_7Hb6SEup06H2hkE21w0_xZIkf_C54BkxmcSvsgXYe4u2lTf7tnIg1h6E"
+  }
+}

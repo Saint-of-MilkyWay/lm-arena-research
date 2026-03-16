@@ -1,0 +1,30 @@
+[
+  {
+    "type": "warning",
+    "text": "[.WebGL-0x10406dcd800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+  },
+  {
+    "type": "error",
+    "text": " Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback."
+  },
+  {
+    "type": "error",
+    "text": "%c%d font-size:0;color:transparent NaN"
+  },
+  {
+    "type": "error",
+    "text": "%c%d font-size:0;color:transparent NaN"
+  },
+  {
+    "type": "warning",
+    "text": "%c%d font-size:0;color:transparent NaN"
+  },
+  {
+    "type": "warning",
+    "text": "%c%d font-size:0;color:transparent NaN"
+  },
+  {
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 401 ()"
+  }
+]

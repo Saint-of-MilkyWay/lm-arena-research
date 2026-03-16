@@ -1,0 +1,22 @@
+{
+  "name": "lm-arena-research",
+  "version": "1.0.0",
+  "description": "A local research tool for hypothesis refinement through LLM response comparison. Designed for research assistance -- not leaderboard manipulation.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "capture": "node scripts/arena_capture.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "crawlee": "^3.16.0",
+    "playwright": "^1.58.2"
+  }
+}
